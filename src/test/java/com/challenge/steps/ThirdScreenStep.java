@@ -34,6 +34,8 @@ public class ThirdScreenStep {
         return price.getText();
     }
     public void tomarCaptura(){
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(40));
+        wait.until(ExpectedConditions.visibilityOfElementLocated(ThirdScreen.formInput));
         screenShot();
     }
 }

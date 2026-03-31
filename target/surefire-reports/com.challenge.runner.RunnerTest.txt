@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: com.challenge.runner.RunnerTest
 -------------------------------------------------------------------------------
-Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 26.50 s -- in com.challenge.runner.RunnerTest
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 16.40 s -- in com.challenge.runner.RunnerTest
