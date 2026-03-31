@@ -21,16 +21,28 @@ Característica: Adquirir un paquete básico en la página web de Interseguro
     | AAA123 | AB MOTORS | AB-150BXR |
     | BBB321 | TOYOTA    | Corolla   |
 
-  Esquema del escenario: Verificar ingreso de marca del vehículo incorrecto en la web de Interseguro al insertar el modelo en el campo de marca
+  Esquema del escenario: Verificar ingreso de marca del vehículo incorrecto en la web de Interseguro al insertar nombre de marca inválido
     Dado que ingreso la placa "<placa>"
     Y hago click en el botón editar
-    Cuando edito la marca del auto "<modelo>"
+    Cuando edito la marca del auto "<marca>"
+    Entonces verifico
+
+    Ejemplos:
+      | placa  | marca     |
+      | AAA123 | ABAAAAAAA |
+      | BBB321 | @SAS123   |
+
+  Esquema del escenario: Verificar ingreso de marca del vehículo incorrecto en la web de Interseguro al insertar nombre de modelo inválido
+    Dado que ingreso la placa "<placa>"
+    Y hago click en el botón editar
+    Cuando edito el modelo del auto "<modelo>"
     Entonces verifico
 
     Ejemplos:
       | placa  | modelo    |
-      | AAA123 | AB-150BXR |
-      | BBB321 | Corolla   |
+      | AAA123 | ABAAAAAAA |
+      | BBB321 | @SAS123   |
+
 
   Esquema del escenario: Verificar la selección del paquete de SOAT más económico exitosa en la web de Interseguro
     Dado que ingreso la placa "<placa>"
@@ -41,5 +53,4 @@ Característica: Adquirir un paquete básico en la página web de Interseguro
 
     Ejemplos:
       | placa  | nombrePantalla    |
-      | AAA123 | |
-      | BBB321 | |
+      | AAA123 | Resumen del Pedido|
