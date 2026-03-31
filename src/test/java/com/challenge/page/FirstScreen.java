@@ -1,20 +1,20 @@
 package com.challenge.page;
 
-import org.openqa.selenium.WebElement;
-import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.By;
+
 
 
 public class FirstScreen {
 
-    @FindBy(xpath = "//*[@id=\"make\"]")
-    public WebElement makeInput;
+    public static By makeInput = By.xpath("//*[@id=\"make\"]");
 
-    @FindBy(xpath = "//*[@id=\"model\"]")
-    public WebElement modelInput;
+    public static By modelInput = By.xpath("//*[@id=\"model\"]");
 
-    @FindBy(xpath = "//*[@id=\"__layout\"]/section/div[1]/section/section[1]/div[1]/div/div/div[1]/div[1]/div[2]/div/h5[2]")
-    public WebElement carInfo;
+    public static By carInfo = By.xpath("//*[@id=\"__layout\"]/section/div[1]/section/section[1]/div[1]/div/div/div[1]/div[1]/div[2]/div/h5[2]");
 
-    @FindBy(xpath = "//*[@id=\"__layout\"]/section/div[1]/section/section[1]/div[1]/div/div/div[1]/div[1]/div[2]/span")
-    public WebElement editButton;
+    public static By editButton = By.xpath("//*[@id=\"__layout\"]/section/div[1]/section/section[1]/div[1]/div/div/div[1]/div[1]/div[2]/span");
+
+    public static By modal = By.xpath("//*[@id=\"__layout\"]/section/div[1]/section/div[1]/section/div[1]");
+    public static By okButton = By.xpath("//*[@id=\"__layout\"]/section/div[1]/section/div[1]/section/div[2]/div[5]/div/div[3]/button");
+
 }

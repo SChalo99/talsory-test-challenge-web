@@ -1,13 +1,10 @@
 package com.challenge.page;
 
-import org.openqa.selenium.WebElement;
-import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.By;
 
 public class MainScreen {
 
-    @FindBy(xpath = "//*[@id=\"plate\"]")
-    public WebElement plateInput;
+    public static By plateInput = By.xpath("//*[@id=\"plate\"]");
 
-    @FindBy(xpath = "//*[@id=\"home\"]/div[2]/div/div[1]/div[3]/div[1]/div/div[1]/button")
-    public WebElement cotizarBtn;
+    public static By cotizarBtn = By.xpath("//*[@id=\"home\"]/div[2]/div/div[1]/div[3]/div[1]/div/div[1]/button");
 }

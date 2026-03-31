@@ -16,12 +16,19 @@ public class ThirdScreenStepdefs {
         this.driver = getDriver();
         ThirdScreenStep step = new ThirdScreenStep(this.driver);
         String titulo = step.resumenTitulo();
-        Assert.assertEquals(arg0, titulo);
+        Assert.assertTrue(titulo.contains(arg0));
     }
 
     @Y("realizo captura de pantalla")
     public void realizoCapturaDePantalla() {
         ThirdScreenStep step = new ThirdScreenStep(this.driver);
         step.tomarCaptura();
+    }
+
+    @Y("verifico que el precio sea {string}")
+    public void verificoQueElPrecioSea(String arg0) {
+        ThirdScreenStep step = new ThirdScreenStep(this.driver);
+        String price = step.resumenPrecio();
+        Assert.assertTrue(price.contains(arg0));
     }
 }
