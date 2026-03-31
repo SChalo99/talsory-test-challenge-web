@@ -1,0 +1,14 @@
+com/challenge/page/MainScreen.class
+com/challenge/stepsdefinitions/FirstScreenStepdefs.class
+com/challenge/steps/ThirdScreenStep.class
+com/challenge/steps/SecondScreenStep.class
+com/challenge/steps/FirstScreenStep.class
+com/challenge/page/SecondScreen.class
+com/challenge/stepsdefinitions/SecondScreenStepdefs.class
+com/challenge/stepsdefinitions/ThirdScreenStepdefs.class
+com/challenge/steps/MainScreenStep.class
+com/challenge/core/DriverManager.class
+com/challenge/runner/RunnerTest.class
+com/challenge/page/FirstScreen.class
+com/challenge/page/ThirdScreen.class
+com/challenge/stepsdefinitions/MainScreenStepDefs.class
